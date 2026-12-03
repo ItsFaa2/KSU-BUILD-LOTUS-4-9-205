@@ -1,0 +1,18 @@
+Parsing boot image: [../../output/boot-ksu-ak3-dryrun.img]
+HEADER_VER      [2]
+KERNEL_SZ       [12172622]
+RAMDISK_SZ      [789137]
+SECOND_SZ       [0]
+RECOV_DTBO_SZ   [0]
+DTB_SZ          [110955]
+OS_VERSION      [10.0.0]
+OS_PATCH_LEVEL  [2020-08]
+PAGESIZE        [2048]
+NAME            []
+CMDLINE         [bootopt=64S3,32N2,64N2 androidboot.selinux=permissive buildvariant=user]
+CHECKSUM        [b79b1e5eaa5a7269cb21a8e46e78a034ad55cd16000000000000000000000000]
+KERNEL_DTB_SZ   [110859]
+KERNEL_FMT      [gzip]
+RAMDISK_FMT     [gzip]
+[boot/sign.rs:242] unexpected ASN.1 DER tag: expected SEQUENCE, got APPLICATION [1] (primitive)
+VBMETA

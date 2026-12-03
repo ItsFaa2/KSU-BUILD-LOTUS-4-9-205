@@ -1,0 +1,11 @@
+cactus/out/
+cactus/.git/
+**/*.o
+**/*.ko
+**/*.cmd
+**/*.tmp
+**/.tmp_*
+*.zip
+cactus/.git-backup/
+AnyKernel3-KSU-4.9.205/.git-backup/
+AnyKernel3-KSU-official/.git-backup/

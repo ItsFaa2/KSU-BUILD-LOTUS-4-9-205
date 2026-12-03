@@ -1,0 +1,18 @@
+Parsing boot image: [boot-stock.img]
+HEADER_VER      [2]
+KERNEL_SZ       [11590294]
+RAMDISK_SZ      [789137]
+SECOND_SZ       [0]
+RECOV_DTBO_SZ   [0]
+DTB_SZ          [110955]
+OS_VERSION      [10.0.0]
+OS_PATCH_LEVEL  [2020-08]
+PAGESIZE        [2048]
+NAME            []
+CMDLINE         [bootopt=64S3,32N2,64N2 androidboot.selinux=permissive buildvariant=user]
+CHECKSUM        [720698d934a0864feccb4d758527308ddc7fdd3f000000000000000000000000]
+KERNEL_DTB_SZ   [110859]
+KERNEL_FMT      [gzip]
+RAMDISK_FMT     [gzip]
+[boot/sign.rs:242] unexpected ASN.1 DER tag: expected SEQUENCE, got APPLICATION [1] (primitive)
+VBMETA
